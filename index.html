@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>T-shirt Personnalisé – MonShop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/@jaames/iro@5"></script>
+</head>
+
+<body>
+
+  <!-- Toast notification -->
+  <div id="toast" class="toast" aria-live="polite"></div>
+
+  <!-- Header -->
+  <header class="topbar">
+    <div class="topbar__inner">
+<a class="brand" href="#">
+  <img src="logo.png" alt="Vas" class="brand-logo" />
+</a>      <div class="search-wrap">
+        <svg class="search-icon" viewBox="0 0 20 20" fill="none"><circle cx="9" cy="9" r="6" stroke="currentColor" stroke-width="1.8"/><path d="m14 14 3 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        <input class="search" type="search" placeholder="Rechercher un produit…" />
+      </div>
+      <nav class="nav">
+        <a href="#">Compte</a>
+        <a href="#">Commandes</a>
+        <a class="cart-btn" href="#" aria-label="Panier">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Breadcrumb -->
+  <div class="breadcrumb-bar">
+    <div class="breadcrumb-inner">
+      <a href="#">Accueil</a>
+      <span>›</span>
+      <a href="#">Vêtements</a>
+      <span>›</span>
+      <span>T-shirt personnalisé</span>
+    </div>
+  </div>
+
+  <main class="page">
+    <div class="product-grid">
+
+      <!-- Thumbnails -->
+      <aside class="thumbs" aria-label="Miniatures produit">
+        <button class="thumb is-active" type="button" data-image="tshirt_1.png">
+          <img src="tshirt_1.png" alt="Vue 1" />
+        </button>
+        <button class="thumb" type="button" data-image="model.jpg">
+          <img src="model.jpg" alt="Vue 2" />
+        </button>
+    
+      </aside>
+
+      <!-- Media preview -->
+      <section class="media" aria-label="Aperçu produit">
+        <div id="container" class="preview" id="zoomContainer">
+          <div class="zoom-hint">
+            <svg viewBox="0 0 20 20" fill="none"><circle cx="9" cy="9" r="5.5" stroke="currentColor" stroke-width="1.5"/><path d="m14 14 3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M9 6v6M6 9h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            Zoom
+          </div>
+          <svg id="product-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180.27 157.83" role="img" aria-label="T-shirt">
+            <path id="product-shape"
+              d="m0 65.03 32.12-46.1s.5-4.17 33.13-16.97c0 0 1.95 13.5 18.4 17.37l-.06 138.5-51.2-.32 1.77-75.21s2.31 3.85-9.61-3.79zM96.78 157.77s.29-135.82-.63-138.5c0 0 14.19-2.72 19.36-15.97.07-.18.3-.81.36-.99 3.16 1.3 6.81 2.81 10.03 4.18 2.27.97 4.41 1.83 6.59 2.87 2.78 1.29 7.67 3.65 9.97 5.16 2.81 1.83 5.39 2.69 13.53 15.14l24.26 35.4-25.98 14.67c-1.29.69-2.31 1.08-3.44 1.81-2.64 1.69-3.64 1.4-4.84 1.09.22 6.33.62 19.14.62 19.18l1.12 55.72c-6.86.04-19.65.11-26.51.14-5.99.03-18.47.09-24.46.11ZM69.35.33l.76-.33S89.1 7.8 110.2 0l.84.34s-3.07 8.21-7.72 11.7c0 0-10.3 8.71-24.08 1.68 0 0-6.56-3.39-9.89-13.4Z"
+            />
+          </svg>
+          <img id="background-image" src="tshirt_1.png" alt="T-shirt" />
+        </div>
+
+        <div class="media-footer">
+          <div class="media-dots">
+            <button class="dot is-active" data-idx="0" aria-label="Vue 1"></button>
+            <button class="dot" data-idx="1" aria-label="Vue 2"></button>
+            <button class="dot" data-idx="2" aria-label="Vue 3"></button>
+          </div>
+          <span class="zoom-label">Survole pour zoomer</span>
+        </div>
+      </section>
+
+      <!-- Détails produit -->
+      <section class="details" aria-label="Détails produit">
+        <div class="badge-row">
+          <span class="tag tag--new">Nouveau</span>
+          <span class="tag tag--eco">Éco-responsable</span>
+        </div>
+
+        <h1 class="title">T-shirt personnalisé <em>Coupe unisexe</em></h1>
+
+        <div class="meta">
+          <div class="stars" aria-label="4 étoiles sur 5">
+            ★★★★<span class="star-empty">★</span>
+          </div>
+          <a class="link" href="#reviews">1 248 avis</a>
+          <span class="sep">·</span>
+          <span class="muted">500+ achetés ce mois-ci</span>
+        </div>
+
+        <div class="price-line">
+          <span class="price">19,99 €</span>
+          <span class="price-old">24,99 €</span>
+          <span class="discount-badge">−20%</span>
+        </div>
+
+        <div class="trust-row">
+          <span class="trust-item">🚚 Livraison 2–4j</span>
+          <span class="trust-item">↩ Retours 30j</span>
+          <span class="trust-item">🔒 Paiement sécurisé</span>
+        </div>
+
+        <hr class="divider" />
+
+        <!-- Couleur -->
+        <h2 class="sub">Couleur du tissu</h2>
+
+        <!-- Swatches rapides -->
+        <div class="swatches" id="swatches">
+          <button class="swatch is-active" data-color="#6DB52C" style="background:#6DB52C" title="Vert forêt" aria-label="Vert forêt"></button>
+          <button class="swatch" data-color="#2563EB" style="background:#2563EB" title="Bleu cobalt" aria-label="Bleu cobalt"></button>
+          <button class="swatch" data-color="#DC2626" style="background:#DC2626" title="Rouge vif" aria-label="Rouge vif"></button>
+          <button class="swatch" data-color="#7C3AED" style="background:#7C3AED" title="Violet" aria-label="Violet"></button>
+          <button class="swatch" data-color="#F59E0B" style="background:#F59E0B" title="Ambre" aria-label="Ambre"></button>
+          <button class="swatch" data-color="#111827" style="background:#111827" title="Noir" aria-label="Noir"></button>
+          <button class="swatch" data-color="#F3F4F6" style="background:#F3F4F6;border:1px solid #d1d5db" title="Blanc" aria-label="Blanc"></button>
+          <button class="swatch swatch--custom" id="customSwatchBtn" title="Couleur personnalisée" aria-label="Couleur personnalisée">+</button>
+        </div>
+
+        <!-- Picker avancé (masqué par défaut) -->
+        <div class="picker-panel" id="pickerPanel" hidden>
+          <div class="picker-wrap">
+            <div id="picker"></div>
+            <div class="picker-controls">
+              <div class="picker-row">
+                <span class="chip" id="previewChip"></span>
+                <label class="field">
+                  <span>Hex</span>
+                  <input id="hexInput" type="text" value="#6DB52C" maxlength="7" />
+                </label>
+                <button id="copyBtn" class="btn btn-icon" type="button" title="Copier">
+                  <svg viewBox="0 0 20 20" fill="none"><rect x="7" y="7" width="10" height="10" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M3 13V4a1 1 0 0 1 1-1h9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+                </button>
+              </div>
+              <div class="picker-row">
+                <label class="field field--grow">
+                  <span>Format</span>
+                  <select id="formatSelect">
+                    <option value="hex" selected>Hex</option>
+                    <option value="rgb">RGB</option>
+                    <option value="hsl">HSL</option>
+                  </select>
+                </label>
+                <output id="formattedOut" class="out">#6DB52C</output>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <hr class="divider" />
+
+        <!-- Taille -->
+        <h2 class="sub">Taille</h2>
+        <div class="size-grid" id="sizeGrid">
+          <button class="size-btn" type="button">XS</button>
+          <button class="size-btn is-active" type="button">S</button>
+          <button class="size-btn" type="button">M</button>
+          <button class="size-btn" type="button">L</button>
+          <button class="size-btn" type="button">XL</button>
+          <button class="size-btn" type="button">XXL</button>
+        </div>
+        <a class="size-guide-link" href="#">Guide des tailles →</a>
+
+        <hr class="divider" />
+
+        <h2 class="sub">Description</h2>
+        <p class="desc-text">
+          T-shirt doux et respirant, idéal pour la personnalisation. La bande centrale laisse apparaître l'image de fond pour un rendu premium.
+        </p>
+
+        <details class="accordion">
+          <summary>
+            <svg viewBox="0 0 20 20" fill="none"><path d="M4 7l6 6 6-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            Caractéristiques
+          </summary>
+          <ul>
+            <li>Matière : 80% coton / 20% polyester</li>
+            <li>Entretien : lavage machine 30°C</li>
+            <li>Tailles : XS à XXL</li>
+            <li>Coupe unisexe décontractée</li>
+          </ul>
+        </details>
+
+        <details class="accordion">
+          <summary>
+            <svg viewBox="0 0 20 20" fill="none"><path d="M4 7l6 6 6-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            Livraison & retours
+          </summary>
+          <p>Livraison estimée : 2–4 jours ouvrés · Retours acceptés sous 30 jours sans justification.</p>
+        </details>
+      </section>
+
+      <!-- Buy box -->
+      <aside class="buybox" aria-label="Achat">
+        <div class="buybox__card">
+          <div class="buy-price">19,99 € <span class="buy-price-old">24,99 €</span></div>
+          <div class="stock in">
+            <span class="stock-dot"></span> En stock
+          </div>
+
+          <div class="ship">
+            <div><strong>Livraison :</strong> 2–4 jours ouvrés</div>
+            <div class="muted">Gratuite dès 25 €</div>
+          </div>
+
+          <div class="qty-row">
+            <label class="field">
+              <span>Quantité</span>
+              <div class="qty-control">
+                <button class="qty-btn" id="qtyMinus" type="button" aria-label="Diminuer">−</button>
+                <input id="qtyInput" class="qty-input" type="number" value="1" min="1" max="99" readonly />
+                <button class="qty-btn" id="qtyPlus" type="button" aria-label="Augmenter">+</button>
+              </div>
+            </label>
+          </div>
+
+          <button class="btn btn-primary" id="addToCartBtn" type="button">
+            <svg viewBox="0 0 20 20" fill="none"><path d="M6 2 4 6v12a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V6l-2-4z" stroke="currentColor" stroke-width="1.5"/><line x1="4" y1="6" x2="16" y2="6" stroke="currentColor" stroke-width="1.5"/><path d="M12 9a2 2 0 0 1-4 0" stroke="currentColor" stroke-width="1.5"/></svg>
+            Ajouter au panier
+          </button>
+          <button class="btn btn-secondary" type="button">Acheter maintenant</button>
+
+          <p class="muted small">Paiement sécurisé · Vendu par MonShop</p>
+        </div>
+
+        <!-- Couleur sélectionnée -->
+        <div class="buybox__card color-summary">
+          <span class="color-dot" id="colorDotPreview"></span>
+          <div>
+            <div class="color-summary-label">Couleur sélectionnée</div>
+            <strong id="selectedColorText">#6DB52C</strong>
+          </div>
+        </div>
+
+        <!-- Badges confiance -->
+        <div class="trust-badges">
+          <div class="trust-badge">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="currentColor" stroke-width="1.8"/></svg>
+            <span>Paiement 100% sécurisé</span>
+          </div>
+          <div class="trust-badge">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M20 12V22H4V12" stroke="currentColor" stroke-width="1.8"/><path d="M22 7H2v5h20V7z" stroke="currentColor" stroke-width="1.8"/><path d="M12 22V7" stroke="currentColor" stroke-width="1.8"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z" stroke="currentColor" stroke-width="1.8"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z" stroke="currentColor" stroke-width="1.8"/></svg>
+            <span>Retours gratuits 30 jours</span>
+          </div>
+        </div>
+      </aside>
+
+    </div>
+
+    <!-- Reviews -->
+    <section id="reviews" class="reviews">
+      <h2>Avis clients <span class="review-count">1 248</span></h2>
+      <div class="review-summary">
+        <div class="review-score">4.2</div>
+        <div>
+          <div class="stars big">★★★★<span class="star-empty">★</span></div>
+          <div class="muted">Basé sur 1 248 avis vérifiés</div>
+        </div>
+      </div>
+      <p class="muted" style="margin-top:16px">Les avis seront affichés ici.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
